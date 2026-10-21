@@ -1,0 +1,14 @@
+#!/usr/bin/env sh
+# Lanzador de tdn-explorer para Linux y macOS. Solo Node (o Bun).
+set -e
+
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+
+if command -v bun >/dev/null 2>&1; then
+  exec bun "${SCRIPT_DIR}/tdn.mjs" "$@"
+elif command -v node >/dev/null 2>&1; then
+  exec node "${SCRIPT_DIR}/tdn.mjs" "$@"
+else
+  echo "Error: tdn-explorer necesita Node.js 18 o superior (o Bun)." >&2
+  exit 1
+fi
