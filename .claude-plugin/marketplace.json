@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Skills de Resultar para agentes de codificacion: documentacion de TOTVS Protheus, ADVPL y TLPP.",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "tdn-explorer",
       "source": "./",
-      "description": "Busca en el TOTVS Developer Network y lee sus paginas como markdown con la fecha de ultima edicion a la vista.",
-      "version": "1.0.0",
+      "description": "Busca en el TOTVS Developer Network, lee sus paginas como markdown con la fecha de ultima edicion, recorre arboles, descarga adjuntos y mide la fidelidad del markdown.",
+      "version": "3.1.0",
       "author": {
         "name": "Mario Alberto Pereyra J."
       },

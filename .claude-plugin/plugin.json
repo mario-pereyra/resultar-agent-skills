@@ -1,7 +1,7 @@
 {
   "name": "tdn-explorer",
-  "description": "Search TOTVS Developer Network (TDN) and read its pages as sourced markdown with their last-edited date. Find docs with CQL, read a page, walk its tree, download attachments, list recent changes. Use for ADVPL, TLPP, Protheus, MVC, Pontos de Entrada, Logix, RM and Fluig questions.",
-  "version": "1.0.0",
+  "description": "Search TOTVS Developer Network (TDN) and extract its pages as markdown — find docs with CQL, read a page, walk its page tree, download attachments (.prw source, .ch headers, screenshots), list recent changes. Use for ADVPL, TLPP, Protheus, MVC (FWFormModel, FWExecView), Pontos de Entrada, Logix, RM or Fluig.",
+  "version": "3.1.0",
   "author": {
     "name": "Mario Alberto Pereyra J."
   },
