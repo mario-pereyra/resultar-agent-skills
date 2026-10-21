@@ -2,7 +2,7 @@
 
 Skills para agentes de codificación (**Claude Code, Cursor, Windsurf, Roo Code, Antigravity, Aider** y [75 más](https://github.com/vercel-labs/skills)) orientadas al trabajo diario con **TOTVS Protheus, ADVPL y TLPP**.
 
-Este repositorio es el **canal de distribución** de las herramientas: contiene cada skill con su documentación de uso y su herramienta empaquetada como un único archivo, lista para usar.
+Este repositorio es el **canal de distribución** de las herramientas: contiene cada skill con su documentación de uso y sus herramientas listas para usar.
 
 ---
 
@@ -51,14 +51,15 @@ Con `-g` se instala para todo el usuario en vez del proyecto.
 ### Requisitos
 
 - **Node 18+** — ya está instalado si usas cualquiera de estos agentes
-- Sin dependencias ni instalación adicional: cada herramienta es un archivo
+- La CLI no tiene dependencias: se ejecuta con Node, sin `npm install`
+- Opcional: el servidor MCP (`mcp/`) y el comando `tools` necesitan `npm install` en la carpeta de la skill
 
 Funciona igual en **Linux**, **Windows** y **macOS**.
 
 ### Primer uso
 
 ```bash
-node .claude/skills/tdn-explorer/tdn.mjs spaces
+node .claude/skills/tdn-explorer/scripts/tdn.mjs spaces
 ```
 
 Funciona sin credenciales. Opcionalmente, con `TDN_PAT` en el entorno accedés a más código de ejemplo.
@@ -69,7 +70,7 @@ Funciona sin credenciales. Opcionalmente, con `TDN_PAT` en el entorno accedés a
 
 ### 🔍 `tdn-explorer`
 
-Busca en el **TOTVS Developer Network** y extrae sus páginas como markdown, con la fecha de última edición a la vista — encuentra documentación con CQL, lee una página, recorre su árbol, descarga adjuntos (fuentes `.prw`, headers `.ch`, capturas) y lista cambios recientes. Para ADVPL, TLPP, Protheus, MVC, Puntos de Entrada, Logix, RM o Fluig.
+Busca en el **TOTVS Developer Network** y extrae sus páginas como markdown, con la fecha de última edición a la vista — encuentra documentación con CQL, lee una página, recorre su árbol, descarga adjuntos (fuentes `.prw`, headers `.ch`, capturas), lista cambios recientes, mide qué parte de una página llega al markdown (`verify`) y exporta el catálogo de tools del MCP (`tools`). Para ADVPL, TLPP, Protheus, MVC, Puntos de Entrada, Logix, RM o Fluig.
 
 Documentación de uso: [`skills/tdn-explorer/SKILL.md`](skills/tdn-explorer/SKILL.md)
 
@@ -86,9 +87,18 @@ resultar-agent-skills/
 └── skills/
     └── tdn-explorer/
         ├── SKILL.md          · instrucciones para el agente
-        ├── tdn.mjs           · la herramienta (un archivo, sin dependencias)
-        └── references/       · guías de consulta (espacios, CQL, recetas)
+        ├── package.json      · dependencias opcionales del MCP
+        ├── mcp/              · servidor MCP (siete tools)
+        ├── references/       · guías de consulta (espacios, CQL, recetas, API, MCP)
+        └── scripts/          · la CLI (Node 18+, sin dependencias)
+            ├── tdn.mjs       · punto de entrada
+            └── lib/          · cliente HTTP, markdown, búsqueda
 ```
+
+Este canal publica solo lo necesario para **usar** la skill. La suite de pruebas
+(93 archivos entre fixtures y casos) y el banco de evaluación viven en el
+repositorio de desarrollo, así que las referencias a `scripts/test/` y `npm test`
+que aparecen en `references/mcp.md` apuntan a ese repositorio, no a este.
 
 ---
 
