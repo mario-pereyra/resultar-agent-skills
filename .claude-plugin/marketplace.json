@@ -18,6 +18,17 @@
       },
       "keywords": ["totvs", "protheus", "advpl", "tlpp", "tdn", "documentacion"],
       "category": "development"
+    },
+    {
+      "name": "rpo-inspector",
+      "source": "./skills/rpo-inspector",
+      "description": "Consulta el RPO de un AppServer Protheus sin VS Code: inspector de objetos y funciones, validacion de servidor y metadatos del RPO, hablando LSP con advpls.exe y reutilizando los tokens de servers.json (sin pedir contrasena).",
+      "version": "1.0.0",
+      "author": {
+        "name": "Mario Alberto Pereyra J."
+      },
+      "keywords": ["totvs", "protheus", "advpl", "tlpp", "rpo", "appserver", "tds-vscode", "compilacion"],
+      "category": "development"
     }
   ]
 }

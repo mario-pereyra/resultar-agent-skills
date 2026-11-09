@@ -1,0 +1,9 @@
+{
+  "name": "rpo-inspector",
+  "description": "Consulta el RPO de un AppServer Protheus sin VS Code: inspector de objetos y funciones, validación de servidor y metadatos del RPO, hablando LSP con advpls.exe y reutilizando los tokens de servers.json.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mario Alberto Pereyra J."
+  },
+  "skills": "."
+}

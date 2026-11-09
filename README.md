@@ -74,6 +74,18 @@ Busca en el **TOTVS Developer Network** y extrae sus páginas como markdown, con
 
 Documentación de uso: [`skills/tdn-explorer/SKILL.md`](skills/tdn-explorer/SKILL.md)
 
+### 🗄️ `rpo-inspector`
+
+Consulta el **RPO de un AppServer Protheus** sin abrir VS Code: inspector de objetos y funciones (con fecha de compilación y fuente:línea de cada función), validación del servidor y metadatos del repositorio. Habla LSP/JSON-RPC con `advpls.exe` — el mismo binario que usa tds-vscode — y autentica reutilizando los tokens que la extensión guarda en `~/.totvsls/servers.json`, **sin pedir contraseña**. Ideal para verificar que una compilación quedó en el RPO o listar las customizaciones de un ambiente.
+
+Requisitos: Node 18+, la extensión `TOTVS.tds-vscode` instalada y el servidor registrado en `servers.json`.
+
+```bash
+node skills/rpo-inspector/scripts/tds_ls_client.mjs functions --name MI_SERVIDOR --filter MATA410
+```
+
+Documentación de uso: [`skills/rpo-inspector/SKILL.md`](skills/rpo-inspector/SKILL.md)
+
 ---
 
 ## Estructura
@@ -85,14 +97,18 @@ resultar-agent-skills/
 ├── LICENSE.md
 ├── README.md
 └── skills/
-    └── tdn-explorer/
+    ├── tdn-explorer/
+    │   ├── SKILL.md          · instrucciones para el agente
+    │   ├── package.json      · dependencias opcionales del MCP
+    │   ├── mcp/              · servidor MCP (siete tools)
+    │   ├── references/       · guías de consulta (espacios, CQL, recetas, API, MCP)
+    │   └── scripts/          · la CLI (Node 18+, sin dependencias)
+    │       ├── tdn.mjs       · punto de entrada
+    │       └── lib/          · cliente HTTP, markdown, búsqueda
+    └── rpo-inspector/
         ├── SKILL.md          · instrucciones para el agente
-        ├── package.json      · dependencias opcionales del MCP
-        ├── mcp/              · servidor MCP (siete tools)
-        ├── references/       · guías de consulta (espacios, CQL, recetas, API, MCP)
-        └── scripts/          · la CLI (Node 18+, sin dependencias)
-            ├── tdn.mjs       · punto de entrada
-            └── lib/          · cliente HTTP, markdown, búsqueda
+        ├── references/       · protocolo $totvsserver/* documentado
+        └── scripts/          · tds_ls_client.mjs (Node 18+, sin dependencias)
 ```
 
 Este canal publica solo lo necesario para **usar** la skill. La suite de pruebas
