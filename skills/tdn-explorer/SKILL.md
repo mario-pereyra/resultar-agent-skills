@@ -5,6 +5,9 @@ description: Search TOTVS Developer Network (TDN) and extract its pages as markd
 
 # TDN Explorer
 
+> [!WARNING]
+> **Versión congelada (18-12-2026).** Esta versión en Node ya no recibe cambios: la reemplaza una reescritura en Go (`tdn`). Sigue funcionando. Defectos conocidos: algunos diagramas draw.io se leen en una revisión distinta de la que muestra la página, y los diagramas en estilo boceto no se extraen; si la respuesta depende de un diagrama, contrástalo con su PNG.
+
 Lee `https://tdn.totvs.com` (Confluence Server 7.19.17) y devuelve markdown con la fecha de última edición a la vista.
 
 **Funciona sin credenciales.** El núcleo técnico —ADVPL, TLPP, MVC, Puntos de Entrada— es público. `TDN_PAT` es una capa opcional que añade sobre todo código de ejemplo.

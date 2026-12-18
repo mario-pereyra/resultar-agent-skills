@@ -70,6 +70,11 @@ Funciona sin credenciales. Opcionalmente, con `TDN_PAT` en el entorno accedés a
 
 ### 🔍 `tdn-explorer`
 
+> [!WARNING]
+> **Versión congelada desde el 18-12-2026.** `tdn-explorer` se reescribió desde cero en Go, como un binario único (`tdn`) que trae la CLI, el servidor MCP y la skill. Esta versión en Node sigue instalable y funcionando, pero ya no recibe cambios ni correcciones. La versión en Go todavía no se distribuye desde este repositorio.
+>
+> Defectos conocidos que solo corrige la versión nueva: algunos diagramas draw.io se leen en una revisión distinta de la que muestra la página, los diagramas en estilo boceto no se extraen y, en `tree` con más de un nivel, los nietos aparecen al final sin su página padre.
+
 Busca en el **TOTVS Developer Network** y extrae sus páginas como markdown, con la fecha de última edición a la vista — encuentra documentación con CQL, lee una página, recorre su árbol, descarga adjuntos (fuentes `.prw`, headers `.ch`, capturas), lista cambios recientes, mide qué parte de una página llega al markdown (`verify`) y exporta el catálogo de tools del MCP (`tools`). Para ADVPL, TLPP, Protheus, MVC, Puntos de Entrada, Logix, RM o Fluig.
 
 Documentación de uso: [`skills/tdn-explorer/SKILL.md`](skills/tdn-explorer/SKILL.md)

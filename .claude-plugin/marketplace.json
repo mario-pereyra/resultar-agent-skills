@@ -11,8 +11,8 @@
     {
       "name": "tdn-explorer",
       "source": "./",
-      "description": "Busca en el TOTVS Developer Network, lee sus paginas como markdown con la fecha de ultima edicion, recorre arboles, descarga adjuntos y mide la fidelidad del markdown.",
-      "version": "3.1.0",
+      "description": "Busca en el TOTVS Developer Network, lee sus paginas como markdown con la fecha de ultima edicion, recorre arboles, descarga adjuntos y mide la fidelidad del markdown. Version congelada desde el 18-12-2026: ya no recibe cambios.",
+      "version": "3.1.1",
       "author": {
         "name": "Mario Alberto Pereyra J."
       },
